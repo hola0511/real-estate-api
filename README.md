@@ -364,9 +364,3 @@ Se utilizó Zod para:
 - Validación de body
 - Validación de params
 - Validación de query params
-
----
-
-# 👥 Autor
-
-Proyecto académico desarrollado para práctica Backend REST API.
